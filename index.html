@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lærum - Lær um alt!</title>
+  
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navigation">
+  <div class="container navigation__inner">
+    <div class="navigation__logo">{{data:home.navigation.logo}}</div>
+    <button class="navigation__toggle" id="nav-toggle">☰</button>
+    <ul class="navigation__menu" id="nav-menu">
+      
+      <li class="navigation__item">
+        <button class="button button--primary">{{data:home.navigation.cta_text}}</button>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="container hero__content">
+    <h1 class="hero__headline">{{data:home.hero.headline}}</h1>
+    <p class="hero__subheadline">{{data:home.hero.subheadline}}</p>
+    <div class="hero__buttons">
+      <button class="button button--cta">{{data:home.hero.cta_student}}</button>
+      <button class="button button--secondary">{{data:home.hero.cta_teacher}}</button>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM STATEMENT -->
+<section class="section" id="problem">
+  <div class="container">
+    <div class="problem text-center">
+      <h2 class="problem__headline">{{data:home.problem.headline}}</h2>
+      <p class="problem__description">{{data:home.problem.description}}</p>
+    </div>
+  </div>
+</section>
+
+<!-- VALUE PROPOSITIONS -->
+<section class="section section--light" id="value-props">
+  <div class="container">
+    <div class="grid grid--2col">
+      
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how-it-works">
+  <div class="container">
+    <h2 class="text-center">{{data:home.how_it_works.headline}}</h2>
+    <div class="how-it-works grid grid--3col">
+      
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="section section--accent" id="final-cta">
+  <div class="container text-center">
+    <h2 class="text-white">{{data:home.final_cta.headline}}</h2>
+    <div class="final-cta__buttons">
+      <button class="button button--cta">{{data:home.final_cta.cta_student}}</button>
+      <button class="button button--cta">{{data:home.final_cta.cta_teacher}}</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__content">
+      <div class="footer__section">
+        <h3 class="footer__headline">{{data:home.footer.team_headline}}</h3>
+        <div class="footer__team">
+          
+        </div>
+      </div>
+      <div class="footer__section">
+        <h4 class="footer__title">Leinkjur</h4>
+        <ul class="footer__links">
+          
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copyright">{{data:home.footer.copyright}}</p>
+    </div>
+  </div>
+</footer>
+
+
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>

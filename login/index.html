@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stovna Konto - Lærum</title>
+  
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navigation">
+  <div class="container navigation__inner">
+    <div class="navigation__logo">Lærum</div>
+    <button class="navigation__toggle" id="nav-toggle">☰</button>
+    <ul class="navigation__menu" id="nav-menu">
+      <li class="navigation__item">
+        <a href="/" class="navigation__link">Heim</a>
+      </li>
+      <li class="navigation__item">
+        <a href="/#how-it-works" class="navigation__link">Hvussu virkar</a>
+      </li>
+      <li class="navigation__item">
+        <a href="/#about" class="navigation__link">Um okkum</a>
+      </li>
+      <li class="navigation__item">
+        <a href="/login" class="navigation__link navigation__link--active">Stovna konto</a>
+      </li>
+    </ul>
+  </div>
+</nav>
+
+<!-- LOGIN SECTION -->
+<section class="login-page">
+  <div class="login-page__container">
+    <div class="login-form">
+      <div class="login-form__header">
+        <h1 class="login-form__title">{{data:login.title}}</h1>
+        <p class="login-form__subtitle">{{data:login.subtitle}}</p>
+      </div>
+
+      <form class="login-form__form" id="login-form">
+        <div class="form-group">
+          <label for="email" class="form-group__label">{{data:login.email_label}}</label>
+          <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            class="form-group__input" 
+            placeholder="{{data:login.email_placeholder}}"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="password" class="form-group__label">{{data:login.password_label}}</label>
+          <input 
+            type="password" 
+            id="password" 
+            name="password" 
+            class="form-group__input" 
+            placeholder="{{data:login.password_placeholder}}"
+            required
+          >
+        </div>
+
+        <div class="form-group form-group--checkbox">
+          <input 
+            type="checkbox" 
+            id="remember" 
+            name="remember" 
+            class="form-group__checkbox"
+          >
+          <label for="remember" class="form-group__checkbox-label">{{data:login.remember_me}}</label>
+        </div>
+
+        <button type="submit" class="button button--cta button--full">{{data:login.submit_button}}</button>
+      </form>
+
+      <div class="login-form__divider">{{data:login.or_text}}</div>
+
+      <button class="button button--secondary button--full">{{data:login.social_button}}</button>
+
+      <div class="login-form__footer">
+        <p class="login-form__footer-text">
+          {{data:login.no_account}} 
+          <a href="/signup" class="login-form__link">{{data:login.signup_link}}</a>
+        </p>
+        <p class="login-form__footer-text">
+          <a href="/forgot-password" class="login-form__link">{{data:login.forgot_password}}</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__content">
+      <div class="footer__section">
+        <h3 class="footer__headline">Teymið</h3>
+        <div class="footer__team">
+          <div class="footer__member">
+            <p class="footer__member-name">Jákup Einarsson</p>
+            <p class="footer__member-role">Framkvæmdastjóri</p>
+          </div>
+          <div class="footer__member">
+            <p class="footer__member-name">Randi Andreasen</p>
+            <p class="footer__member-role">Tøkniforsvari</p>
+          </div>
+          <div class="footer__member">
+            <p class="footer__member-name">Olavur Ellefsen</p>
+            <p class="footer__member-role">Framboðsstjóri</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer__section">
+        <h4 class="footer__title">Leinkjur</h4>
+        <ul class="footer__links">
+          <li><a href="/" class="footer__link">Heim</a></li>
+          <li><a href="/about" class="footer__link">Um okkum</a></li>
+          <li><a href="/privacy" class="footer__link">Persónvernd</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copyright">© 2026 Lærum. Øll rættindi fylgja. Gjørt við Orlando Studio.</p>
+    </div>
+  </div>
+</footer>
+
+
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
